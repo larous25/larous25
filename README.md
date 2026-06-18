@@ -15,7 +15,7 @@ Life is a grayscale image.
 In this type of image, the set of possible values is defined as \( T = \{0, 1, \ldots, t_{\text{max}} \} \), where \( t_{\text{max}} = 2^n - 1 \) and \( n \) is the number of bits used to represent intensity levels (gray levels). The value \( 0 \) typically represents black, while \( t_{\text{max}} \) represents white.
 
 $$
-f: \mathcal{D}_{f} \subset \mathbb{Z}^{n} \longrightarrow\left\{0,1, \ldots, t_{\max }\right\}
+f: \mathcal{D}_{f} \subset \mathbb{Z}^{n} \longrightarrow{0,1, \ldots, t_{\max }}
 $$
 
 I really like LaTeX, and I find this definition beautiful enough to put somewhere in my profile. XD
